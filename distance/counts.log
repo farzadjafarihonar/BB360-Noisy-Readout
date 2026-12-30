@@ -1,0 +1,21 @@
+X translation orbits by (weight, orbit size) [((24, 60), 1), ((24, 90), 3), ((24, 180), 157), ((26, 180), 3043)]
+X support totals at 24 and 26 28590 547740
+X classes with minimum 24, 26, >=28 399 1134 2562
+X classes present at 26, of which also at 24 1533 399
+X weight-26 supports by class minimum 24 or 26 443700 104040
+logical Paulis modulo phase (weight #X #Y #Z both-logical count)
+24 0 0 24 0 28590
+24 24 0 0 0 28590
+26 0 0 26 0 547740
+26 2 4 20 0 6300
+26 20 4 2 0 6300
+26 26 0 0 0 547740
+X erasures at 27 with multiple supports (multiplicity, count) [(2, 55080)]
+weight   logical-Paulis   X-erasures   both-erasures   total-erasures   optimum-loss mass
+24 57180 28590 0 57180 28590
+25 0 9606240 0 19212480 9606240
+26 1108080 1609592940 0 3219185880 1609592940
+27 0 179323255680 0 358646511360 179323255680
+coefficients of p^24 through p^27 for iid flagged erasures
+uncorrectable 57180 0 1095480 -110160
+optimal logical loss 28590 0 547740 -55080

@@ -1,0 +1,18 @@
+pair 03  nodes 3536551482  stabilizers 24  logicals 441  orbits 219
+pair 14  nodes 437972628  stabilizers 0  logicals 46  orbits 27
+pair 25  nodes 80297122  stabilizers 0  logicals 17  orbits 9
+pair 04  nodes 26436373  stabilizers 0  logicals 6  orbits 2
+pair 15  nodes 2386059  stabilizers 0  logicals 0  orbits 0
+pair 23  nodes 326940  stabilizers 0  logicals 0  orbits 0
+pair 05  nodes 209050  stabilizers 0  logicals 0  orbits 0
+pair 13  nodes 9777  stabilizers 0  logicals 0  orbits 0
+pair 24  nodes 1459  stabilizers 0  logicals 0  orbits 0
+pair 01  nodes 4443  stabilizers 0  logicals 0  orbits 0
+pair 02  nodes 0  stabilizers 0  logicals 0  orbits 0
+pair 12  nodes 0  stabilizers 0  logicals 0  orbits 0
+pair 34  nodes 2499  stabilizers 0  logicals 0  orbits 0
+pair 35  nodes 0  stabilizers 0  logicals 0  orbits 0
+pair 45  nodes 0  stabilizers 0  logicals 0  orbits 0
+cutoff 26  nodes 4084197832  stabilizers 24  logicals 510  orbits 257
+restored weight 24  orbits 161
+restored weight 26  orbits 3043
