@@ -1,0 +1,265 @@
+Checking two-check residual syndromes without a shell
+Syndrome image rank: 174
+Full-image weight-two syndromes: 360
+Pair orbits represented by {0,36} and {0,72}, 180 pairs each
+Pair (0, 36) minimum 12, preimages 1 nodes 521518
+   30 36 42 63 69 90 218 219 220 271 272 324
+Pair (0, 72) minimum 12, preimages 2 nodes 476304
+   18 24 51 78 84 90 96 111 123 138 144 171
+   198 200 202 253 254 306 324 325 326 327 328 329
+Weight-24 logical translates: 180 maximum overlap: 9
+Excess slope per intermediate round: 973495440
+Cycle count: 36 minimum protected bits: 108
+  passed in 1.81 seconds
+Checking noisy auxiliary measurements
+Nonidentity Z stabilizers through weight 14 [(6, 180), (10, 1080), (12, 15390), (14, 9720)]
+Mixed stabilizers by (weight, number of original rows) [((10, 2), 1620), ((12, 2), 30780), ((14, 3), 38880)]
+r = 1 all prefixes verified. First-order / static thresholds 108 144
+r = 2 all prefixes verified. First-order / static thresholds 54 72
+r = 3 all prefixes verified. First-order / static thresholds 36 48
+Unrestricted logical check weights [144, 72]
+Unrestricted static check weights [144, 144, 72]
+PASS
+  passed in 3.76 seconds
+Checking optimal schedules in both models
+  passed in 0.23 seconds
+Checking joint-limit counts and direct small-code MAP tests
+BB360 counts B and A_1 through A_11: 5408308 4992240 3922248 2614128 1468962 689040 265496 81840 19272 3168 288 0
+BB360 equal-rate, X-only excess per round: 1872098640
+Exact MAP n=6 p=t^1 q=1/2*t^1 middle copies=2 excess at t^4: 45/2
+Exact MAP n=6 p=t^1 q=1/2*t^1 middle copies=3 excess at t^4: 0
+Exact MAP n=6 p=t^1 q=1*t^1 middle copies=2 excess at t^4: 54
+Exact MAP n=6 p=t^1 q=1*t^1 middle copies=3 excess at t^4: 0
+Exact MAP n=6 p=t^1 q=2*t^1 middle copies=2 excess at t^4: 90
+Exact MAP n=6 p=t^1 q=2*t^1 middle copies=3 excess at t^4: 0
+Exact MAP n=6 p=t^1 q=1*t^2 middle copies=2 excess at t^5: 36
+Exact MAP n=6 p=t^1 q=1*t^2 middle copies=3 excess at t^5: 0
+Exact MAP n=6 p=t^1 q=1*t^3 middle copies=2 excess at t^6: 36
+Exact MAP n=6 p=t^1 q=1*t^3 middle copies=3 excess at t^6: 0
+Exact MAP n=6 p=t^2 q=1*t^3 middle copies=2 excess at t^9: 36
+Exact MAP n=6 p=t^2 q=1*t^3 middle copies=3 excess at t^9: 0
+Exact MAP n=8 p=t^1 q=1*t^2 middle copies=2 excess at t^6: 168
+Exact MAP n=8 p=t^1 q=1*t^2 middle copies=3 excess at t^6: 0
+PASS
+  passed in 0.87 seconds
+Checking rank-minimal bases on all minimum supports
+Rank 174. Reconstructed all 180 original checks.
+Rank 174. Reconstructed all 180 original checks.
+Physical weights [(6, 6), (10, 168)] incidences 1716
+Singleton report weights [(3, 32), (4, 145), (5, 58), (6, 125)]
+Weight-three cut. L 24 26 30 32 57 59 84 86 90 92 117 119 187 188 189 190 240 242 247 248 249 250 300 302
+Subset 86 119 reports 88 118 120
+Every minimum X support has restricted rank 23 and image distance at least three.
+Supports per sector: 28590 opposite sector verified by explicit duality.
+PASS
+Rank 174. Reconstructed all 180 original checks.
+Rank 174. Reconstructed all 180 original checks.
+Physical weights [(6, 60), (10, 69), (12, 45)] incidences 1590
+Singleton report weights [(3, 57), (4, 140), (5, 119), (6, 44)]
+Weight-three cut. L 19 23 25 29 50 52 79 83 85 89 110 112 180 181 182 183 235 239 240 241 242 243 295 299
+Subset 180 181 239 reports 25 26 30
+Every minimum X support has restricted rank 23 and image distance at least three.
+Supports per sector: 28590 opposite sector verified by explicit duality.
+PASS
+  passed in 5.29 seconds
+Checking adaptive cover optima and all two-fault triggers
+Two-report trigger events per sector 720 overlap in words with singleton events 360
+Invalid records per metacheck class, by common endpoints [(1, 70), (2, 40800)]
+Both sectors, invalid per class and valid globally [(('invalid', 'RR'), 40), (('invalid', 'XR'), 210), (('invalid', 'ZR'), 210), (('valid', 'XX'), 7380), (('valid', 'ZZ'), 7380)]
+Z checks by physical weight [(6, 180), (10, 1080), (12, 15390), (14, 9720)]
+Distinct one-data plus one-report triggers 7560
+Cap 6 maximum 9 witness (18, 78) edge indices [0, 33, 54, 60, 93, 114, 120, 153, 174]
+  one optimal plan ((0,), (6,), (12,), (33,), (45,), (54,), (60,), (66,), (93,))
+  two-site valid triggers by minimum cost {1: 2160, 2: 1080, 3: 1080, 4: 2160, 6: 540, 9: 360}
+  valid-data cost 22680 X-only leading mean at q=p 30960
+  depolarizing leading mean at q=p 11520
+  X-only equal-rate coefficients by budget [1872098640, 57508560, 25959960, 1904760, 1064160, 550440, 36720, 24480, 12240, 0]
+  m = 0 A1..A10 all edges 898603200 706004640 470543040 264413160 124027200 47789280 14731200 3468960 570240 51840
+  m = 1 A1..A10 all edges 57508560 31602060 14233560 5157000 1456560 303360 41760 2880 0 0
+  m = 2 A1..A10 all edges 25959960 14427720 6610080 2443320 704520 149520 20880 1440 0 0
+  m = 3 A1..A10 all edges 1904760 625860 151920 24840 2160 0 0 0 0 0
+  m = 4 A1..A10 all edges 1064160 369720 95520 16560 1440 0 0 0 0 0
+  m = 5 A1..A10 all edges 550440 187020 47760 8280 720 0 0 0 0 0
+  m = 6 A1..A10 all edges 36720 4320 0 0 0 0 0 0 0 0
+  m = 7 A1..A10 all edges 24480 2880 0 0 0 0 0 0 0 0
+  m = 8 A1..A10 all edges 12240 1440 0 0 0 0 0 0 0 0
+  m = 9 A1..A10 all edges 0 0 0 0 0 0 0 0 0 0
+Cap 10 maximum 5 witness (18, 78) edge indices [0, 33, 54, 60, 93, 114, 120, 153, 174]
+  one optimal plan ((0, 6), (0, 33), (12, 45), (54, 60), (66, 93))
+  two-site valid triggers by minimum cost {1: 3240, 2: 1080, 3: 2700, 5: 360}
+  valid-data cost 15300 X-only leading mean at q=p 23580
+  depolarizing leading mean at q=p 9880
+  X-only equal-rate coefficients by budget [1872098640, 49011120, 24442200, 36720, 12240, 0]
+  m = 0 A1..A10 all edges 898603200 706004640 470543040 264413160 124027200 47789280 14731200 3468960 570240 51840
+  m = 1 A1..A10 all edges 49011120 27936720 13007520 4853520 1406160 299040 41760 2880 0 0
+  m = 2 A1..A10 all edges 24442200 13952160 6501600 2426760 703080 149520 20880 1440 0 0
+  m = 3 A1..A10 all edges 36720 4320 0 0 0 0 0 0 0 0
+  m = 4 A1..A10 all edges 12240 1440 0 0 0 0 0 0 0 0
+  m = 5 A1..A10 all edges 0 0 0 0 0 0 0 0 0 0
+Cap 12 maximum 3 witness (18, 78) edge indices [0, 33, 54, 60, 93, 114, 120, 153, 174]
+  one optimal plan ((0, 153, 174), (6, 12, 165), (33, 54, 60))
+  two-site valid triggers by minimum cost {1: 4320, 2: 2160, 3: 900}
+  valid-data cost 11340 X-only leading mean at q=p 19620
+  depolarizing leading mean at q=p 9000
+  X-only equal-rate coefficients by budget [1872098640, 25784280, 1039680, 0]
+  m = 0 A1..A10 all edges 898603200 706004640 470543040 264413160 124027200 47789280 14731200 3468960 570240 51840
+  m = 1 A1..A10 all edges 25784280 14389560 6605760 2443320 704520 149520 20880 1440 0 0
+  m = 2 A1..A10 all edges 1039680 366840 95520 16560 1440 0 0 0 0 0
+  m = 3 A1..A10 all edges 0 0 0 0 0 0 0 0 0 0
+Cap 14 maximum 3 witness (18, 78) edge indices [0, 33, 54, 60, 93, 114, 120, 153, 174]
+  one optimal plan ((0, 6, 12), (33, 54, 60), (45, 66, 93))
+  two-site valid triggers by minimum cost {1: 4320, 2: 2700, 3: 360}
+  valid-data cost 10800 X-only leading mean at q=p 19080
+  depolarizing leading mean at q=p 8880
+  X-only equal-rate coefficients by budget [1872098640, 24955920, 36720, 0]
+  m = 0 A1..A10 all edges 898603200 706004640 470543040 264413160 124027200 47789280 14731200 3468960 570240 51840
+  m = 1 A1..A10 all edges 24955920 14134860 6549360 2435040 703800 149520 20880 1440 0 0
+  m = 2 A1..A10 all edges 36720 4320 0 0 0 0 0 0 0 0
+  m = 3 A1..A10 all edges 0 0 0 0 0 0 0 0 0 0
+PASS
+  passed in 5.91 seconds
+Checking adaptive measurement controller
+Cap 6 reports on the nine-edge witness [[0], [6], [12], [33], [45], [54], [60], [66], [93]]
+Cap 10 reports on the nine-edge witness [[0], [6, 12], [33, 54], [45, 66], [60, 93]]
+Cap 12 reports on the nine-edge witness [[0, 153, 174], [6, 12, 165], [33, 54, 60]]
+Cap 14 reports on the nine-edge witness [[0, 6, 12], [33, 54, 60], [45, 66, 93]]
+Witness negative Z rows 21 48 54 81 168 174
+PASS
+  passed in 1.79 seconds
+Checking unrestricted bases and repeated reports
+r 174 terminal failure bound 5.661075580328848e-13
+Largest K certified by this count 24 excess order at least 25
+Joint bad bases probability bound 0.1560030524234159
+r 348 terminal failure bound 1.5821645012683552e-55
+Largest K certified by this count 45 excess order at least 46
+Joint bad bases probability bound 0.2247391491681174
+Repeated reports per cycle, t=1..12: 3 8 13 18 23 28 33 38 43 48 53 58
+PASS
+  passed in 0.14 seconds
+Checking fully noisy terminal constructions
+Syndrome image rank: 174
+Full-image weight-two syndromes: 360
+Pair orbits represented by {0,36} and {0,72}, 180 pairs each
+Pair (0, 36) minimum 12, preimages 1 nodes 521518
+   30 36 42 63 69 90 218 219 220 271 272 324
+Pair (0, 72) minimum 12, preimages 2 nodes 476304
+   18 24 51 78 84 90 96 111 123 138 144 171
+   198 200 202 253 254 306 324 325 326 327 328 329
+Weight-24 logical translates: 180 maximum overlap: 9
+Excess slope per intermediate round: 973495440
+Cycle count: 36 minimum protected bits: 108
+Nonidentity Z stabilizers through weight 14 [(6, 180), (10, 1080), (12, 15390), (14, 9720)]
+Mixed stabilizers by (weight, number of original rows) [((10, 2), 1620), ((12, 2), 30780), ((14, 3), 38880)]
+Z row dependency weights [(0, 1), (80, 9), (90, 48), (120, 6)]
+Mixed report lower bounds for t=4..23 20 23 24 29 28 31 30 33 32 35 32 35 32 33 30 31 26 27 22 23
+X_only cap 6 extra reports 1200 extra incidences 7200
+Pauli cap 6 extra reports 2400 extra incidences 14400
+X_only cap 10 extra reports 720 extra incidences 7200
+X_only cap 12 extra reports 600 extra incidences 7200
+Pauli cap 10 extra reports 1200 extra incidences 12000
+PASS
+  passed in 5.86 seconds
+Checking correction of eleven combined faults
+Syndrome image rank: 174
+Full-image weight-two syndromes: 360
+Pair orbits represented by {0,36} and {0,72}, 180 pairs each
+Pair (0, 36) minimum 12, preimages 1 nodes 521518
+   30 36 42 63 69 90 218 219 220 271 272 324
+Pair (0, 72) minimum 12, preimages 2 nodes 476304
+   18 24 51 78 84 90 96 111 123 138 144 171
+   198 200 202 253 254 306 324 325 326 327 328 329
+Weight-24 logical translates: 180 maximum overlap: 9
+Excess slope per intermediate round: 973495440
+Cycle count: 36 minimum protected bits: 108
+Nonidentity Z stabilizers through weight 14 [(6, 180), (10, 1080), (12, 15390), (14, 9720)]
+Mixed stabilizers by (weight, number of original rows) [((10, 2), 1620), ((12, 2), 30780), ((14, 3), 38880)]
+Z row dependency weights [(0, 1), (80, 9), (90, 48), (120, 6)]
+Distance 23: X_only weight 6 extra final reports 1140
+Distance 23: Pauli weight 6 extra final reports 2280
+Distance 23: X_only weight 10 extra final reports 684
+Distance 23: X_only weight 12 extra final reports 570
+Distance 23: Pauli weight 10 extra final reports 1140
+PASS
+  passed in 5.62 seconds
+Checking barrier lemma hypotheses
+d    common neighbors of 0,d    common neighbors of 0,2d
+1 [59, 128] [1]
+5 [58, 127] [5]
+6 [33, 159] [6]
+27 [33, 174] [27]
+33 [6, 27] [33]
+58 [5, 59] [58]
+59 [1, 58] [59]
+127 [5, 128] [127]
+128 [1, 127] [128]
+153 [159, 174] [153]
+159 [6, 153] [159]
+174 [27, 153] [174]
+All 12 differences pass. The lemma gives a lower bound of 5.
+  passed in 0.08 seconds
+Checking cap-4 exhaustion and cap-5 paths
+  passed in 0.72 seconds
+Checking path reconstruction
+  passed in 0.52 seconds
+Checking distance/exhaust.cpp
+  passed in 12.65 seconds
+Checking exhaustion through 22
+2.459 s
+  passed in 3.92 seconds
+Checking exhaustion through 24
+49.214 s
+  passed in 49.76 seconds
+Checking exhaustion through 26
+180.834 s
+  passed in 180.90 seconds
+Checking noise/degrees.cpp
+  passed in 3.35 seconds
+Checking half-support degrees
+  passed in 11.32 seconds
+Checking noise_extra/periodic.cpp
+  passed in 2.65 seconds
+Checking periodic masks and unrestricted witness
+Unprotected checks 0 4 8 15 32 34 36 43 60 62 70 77 90 94 98 105 122 124 126 133 150 152 160 167
+Witness passed on all 161 x 180 translates (28590 distinct).
+ab/cd N1 N2 N3 N4 N5
+10/10 0 0 0 0 0
+10/01 0 0 0 0 0
+10/11 0 0 0 0 0
+01/10 0 0 0 0 0
+01/01 0 0 0 0 0
+01/11 0 0 0 0 0
+11/10 1 23 81 0 0
+11/01 1 25 147 56 0
+11/11 1 23 81 0 0
+12/10 1 21 60 0 0
+12/01 1 19 45 24 0
+12/11 1 21 60 0 0
+Order9 N1 N2 N3
+Order9 0 0 0
+Minimum protected checks with at least six translations = 156.
+Optimal masks = 600, translation orbits = 20, stabilizer order = 6.
+Separate witness with three translations: 153 protected checks.
+  passed in 4.01 seconds
+Checking mixed operators and erasures
+  passed in 7.44 seconds
+Checking minimum path counts
+orbits {5: 14, 6: 123, 7: 24}
+supports {5: 2520, 6: 22020, 7: 4050}
+ordered_paths_at_each_support_minimum {5: 25536430080, 6: 141232185584640, 7: 4168255155655680}
+logical_classes_by_best_minimum_support {5: 216, 6: 156, 7: 27}
+  passed in 2.03 seconds
+Checking readout-noise coefficients
+Bipartite estimate, correction, exact C: 26528785536 324 26528785860
+Edges in multipartite exceptions by class sizes: {(1, 1, 1): 1080, (1, 1, 4): 6480}
+Touched-check counts: {34: 900, 35: 4500, 36: 23190}
+Unique weight-two cut, one representative: (102, 174)
+D = 0 6 12 18 33 45 60 66 93 120 126 153
+L minus D = 228 246 247 248 249 250 251 300 302 304 355 356
+Largest nonidentity self-overlap: 9
+Linear coefficient per interim readout: 973495440
+Full-rank mask for every translated support. Unprotected checks: 0 4 8 15 32 34 36 43 60 62 70 77 90 94 98 105 122 124 126 133 150 152 160 167
+  passed in 1.83 seconds
+Checking separate benchmark checker
+{"valid": true, "level": "A", "milestone": "L1", "score": -24, "message": "valid nontrivial X logical of weight 24 => d <= 24; certified ? <= d <= 24"}
+  passed in 0.50 seconds
+Full research replay passed.
